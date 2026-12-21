@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OptionBrief - 期权简报 · Privacy Policy / 隐私政策</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:44px auto;padding:0 20px;background:#07090D;color:#E2E8F0;line-height:1.75}
+  h1{color:#F5A623;font-size:26px;margin-top:12px}h2{color:#F8FAFC;font-size:18px;margin-top:26px}
+  .tag{display:inline-block;background:rgba(245,166,35,0.15);color:#FFD166;padding:3px 10px;border-radius:6px;font-size:12px;font-weight:700}
+  .card{background:#0E1219;border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:18px 20px;margin:18px 0}
+  code{background:#151B26;padding:2px 6px;border-radius:4px;font-size:0.92em}
+  a{color:#F5A623;text-decoration:none}a:hover{text-decoration:underline}
+  hr{border:none;border-top:1px solid rgba(255,255,255,0.1);margin:30px 0}
+</style>
+</head>
+<body>
+  <span class="tag">Effective Date / 生效日期: 2026-12-21</span>
+  <h1>OptionBrief - 期权简报 · 隐私政策 (Privacy Policy)</h1>
+  <p><strong>Developer / 开发者：</strong>Fang Bao / KZG Studio (Team <code>M28HS2882B</code>) · <strong>Bundle IDs：</strong><code>com.kzg.optionbrief</code> · <code>com.kzg.optionbrief.widget</code> · <a href="./support.html">Support / 技术支持</a></p>
+
+  <div class="card">
+    <h2>一、零个人数据收集承诺（中文）</h2>
+    <p><strong>OptionBrief（KZG Option House · 期权简报）</strong>严格遵循隐私优先与纯本地化架构：</p>
+    <p><strong>无需注册登录：</strong>使用本应用无需创建账号、登录或提交您的姓名、邮箱、手机号、券商凭证或个人持仓信息。</p>
+    <p><strong>零追踪、零广告：</strong>应用未集成任何广告 SDK、第三方统计或崩溃遥测 SDK，不收集设备广告标识符（<code>IDFA</code>）或任何跨应用追踪信息（<code>NSPrivacyTracking = false</code>）。App Store 隐私声明为「不收集数据」。</p>
+    <p><strong>纯端侧本地存储：</strong>您的语言与明暗主题偏好、自定义观察席位、标的笔记、本地阈值提醒规则及行情缓存快照均仅保存在您设备本地标准 <code>UserDefaults</code>（<code>CA92.1</code>）与沙盒目录中。您可随时在「设置」中重置本地偏好，或通过卸载应用彻底清除全部数据。</p>
+    <p><strong>可选 Massive.com API Key（仅加密存于 iOS Keychain）：</strong>本应用内置 576 个交易日历史基线，无需联网或密钥即可离线完整使用。若您主动填写个人 Massive.com API Key 以开启实时期权链快照，密钥仅保存在设备本地的硬件加密 iOS Keychain（<code>kSecClassGenericPassword</code> / <code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>）中，绝不写入 <code>UserDefaults</code> 或日志，绝不上传至 KZG 服务器；直连模式仅向 <code>https://api.massive.com</code>（备用 <code>https://api.polygon.io</code>）或您主动配置的个人 HTTPS 代理发起只读请求，且可随时在「设置 → 数据源」一键清除。</p>
+    <p><strong>相册仅写入权限：</strong>仅当您在「导出工作室」主动点击保存日报简表或标的分享卡 PNG 至相册时，系统才会请求「仅添加照片」权限（<code>NSPhotoLibraryAddUsageDescription</code>）。本应用无法读取或访问您相册中的既有照片。</p>
+    <p><strong>免责声明：</strong>OptionBrief 提供的美股期权聚合统计、历史趋势、GEX/OI 曲面与 Black-Scholes 理论收益可视化仅供信息参考与市场微结构学习研究，不构成任何投资建议、证券经纪或交易执行服务。</p>
+    <p><strong>联系我们：</strong><a href="mailto:baofang4@gmail.com">baofang4@gmail.com</a></p>
+  </div>
+
+  <hr>
+
+  <div class="card">
+    <h2>二、Zero Personal Data Collection Policy (English)</h2>
+    <p><strong>OptionBrief (KZG Option House)</strong> (<code>com.kzg.optionbrief</code>, <code>com.kzg.optionbrief.widget</code>) is engineered with a strict privacy-first, local-only architecture:</p>
+    <p><strong>No Account or Login Required:</strong> You do not register an account, sign in, or submit your name, email, phone number, brokerage credentials, or personal portfolio holdings.</p>
+    <p><strong>Zero Tracking &amp; Zero Ads:</strong> OptionBrief contains no advertising SDKs, no third-party analytics or crash-telemetry SDKs, and collects zero IDFA or cross-app tracking identifiers (<code>NSPrivacyTracking = false</code>; App Privacy: <strong>Data Not Collected</strong>).</p>
+    <p><strong>On-Device Local Storage:</strong> Language and theme settings, custom watchlist desks, symbol notes, local threshold alert rules, and cached market snapshots remain exclusively on your device via standard iOS <code>UserDefaults</code> (<code>CA92.1</code>) and sandboxed files. You may reset preferences in Settings or remove all data at any time by uninstalling the app.</p>
+    <p><strong>Optional Massive.com API Key (iOS Keychain Only):</strong> OptionBrief works fully offline out of the box with its built-in 576-session historical baseline. If you optionally enter your personal Massive.com API key for live option chain snapshots, it is stored solely inside your device's encrypted iOS Keychain (<code>kSecClassGenericPassword</code>, <code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>) — never written to <code>UserDefaults</code>, never logged, and never sent to KZG servers. Read-only HTTPS requests go directly to <code>https://api.massive.com</code> (fallback <code>https://api.polygon.io</code>) or a custom HTTPS relay URL you explicitly configure, and can be cleared with one tap under <em>Settings → Data Source</em>.</p>
+    <p><strong>Photo Library Add-Only Access:</strong> Only when you explicitly tap <em>Save to Photos</em> in Export Studio to save a rendered PNG briefing or symbol card does iOS request write-only Photo Library permission (<code>NSPhotoLibraryAddUsageDescription</code>). OptionBrief cannot read or browse your existing photos.</p>
+    <p><strong>Informational &amp; Educational Disclaimer:</strong> All options market visualizations, historical aggregate statistics, GEX/OI surface profiles, and theoretical Black-Scholes payoff models are strictly for informational and educational purposes and do not constitute brokerage services, trade execution, or investment advice.</p>
+    <p><strong>Contact:</strong> <a href="mailto:baofang4@gmail.com">baofang4@gmail.com</a></p>
+  </div>
+
+  <p><a href="./support.html">Support &amp; FAQ / 技术支持与常见问题 →</a></p>
+</body>
+</html>
